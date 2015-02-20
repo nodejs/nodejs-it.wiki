@@ -7,4 +7,4 @@ Se volete contribuire con delle correzioni, fate una fork di questo repository,
 e modificate i file nella cartella content/it dal branch website-pr, dopodichè
 fate una PR.
 
-Vi raccomandiamo di seguire le nostre [regole di stile]
+Vi raccomandiamo di seguire le nostre [regole di stile](https://github.com/iojs/iojs-it/wiki/Regole-di-stile)
