@@ -1,4 +1,5 @@
-TBD
+Le traduzioni devono seguire le [regole generali di traduzione del progetto Mozilla](http://www.mozillaitalia.org/home/regole-generali-di-traduzione/)
+Integrate con quanto segue:
 
 Termini da lasciare in inglese:
 
