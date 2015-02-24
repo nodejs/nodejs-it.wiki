@@ -1,16 +1,17 @@
-Il materiale tradotto del sito si trova nel branch website-pr del repository.
+Il materiale tradotto del sito si trova nel branch website del repository.
 
-Il contenuto tradotto in italiano si trova nella folder content/it. Potete  
-[visualizzarla online qui](https://github.com/iojs/iojs-it/tree/website-pr/content/it)
+Il contenuto tradotto in italiano si trova nella folder website/it. Potete  
+[visualizzarla online qui](https://github.com/iojs/iojs-it/tree/website/website/it)
 
 Se volete contribuire con delle correzioni, fate una fork di questo repository,
-e modificate i file nella cartella content/it dal branch website-pr, dopodichè
+e modificate i file nella cartella website/it dal branch website-pr, dopodichè
 fate una PR.
 
 Vi raccomandiamo di seguire le nostre [regole di stile](https://github.com/iojs/iojs-it/wiki/Regole-di-stile)
 
-Il sito è statico, ed il processo di build è organizzato tramite gulp. Dopo aver clonato il nostro repo,
-eseguite: 
+Il sito è statico, ed il processo di build è organizzato tramite gulp. 
+Per visualizzare il risultato del vostro lavoro, clonate il [repo del website di iojs.org](https://github.com/iojs/website), copiate i file che avete modificato nella cartella content/it
+ed eseguite: 
 
 ```sh
 npm install
